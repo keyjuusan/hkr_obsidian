@@ -61,10 +61,29 @@
                 "file": "Notas/Conectando dos computadoras con arch linux.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Conectando dos computadoras con arch linux"
+            }
+          },
+          {
+            "id": "7e3c50639d978aa3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notas/Para Ana.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Para Ana"
             }
           },
           {
@@ -83,7 +102,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -239,6 +258,8 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:Nuevo Bosquejo": false,
       "switcher:Abrir selector rápido": false,
       "graph:Abrir vista gráfica": false,
       "canvas:Crear nuevo lienzo": false,
@@ -246,16 +267,14 @@
       "templates:Insertar plantilla": false,
       "command-palette:Abrir paleta de comandos": false,
       "bases:Crear nueva base": false,
-      "random-note:Abrir nota al azar": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
+      "random-note:Abrir nota al azar": false
     }
   },
-  "active": "cc20e04cce6b5b1f",
+  "active": "7e3c50639d978aa3",
   "lastOpenFiles": [
+    "Notas/Conectando dos computadoras con arch linux.md",
+    "Notas/Para Ana.md",
     "Notas/ARCHITECT.md.md",
-    "Notas/Conectando dos computadoras con arch linux.md",
-    "Notas/Conectando dos computadoras con arch linux.md",
     "Notas/SPEC.md.md",
     "Notas/Plantilla de AGENTS.md.md",
     "Notas/Planificando mi perfil profesional.md",
@@ -287,7 +306,6 @@
     "Diario",
     "Info Terceros",
     "Bases de datos",
-    "Plantillas",
-    "04 Recursos/Plantillas/Nota.md"
+    "Plantillas"
   ]
 }
