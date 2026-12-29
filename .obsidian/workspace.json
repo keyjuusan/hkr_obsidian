@@ -75,7 +75,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notas/Para Ana.md",
+                "file": "Para Ale.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -83,7 +83,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Para Ana"
+              "title": "Para Ale"
             }
           },
           {
@@ -272,8 +272,8 @@
   },
   "active": "7e3c50639d978aa3",
   "lastOpenFiles": [
-    "Notas/Conectando dos computadoras con arch linux.md",
     "Notas/Para Ana.md",
+    "Notas/Conectando dos computadoras con arch linux.md",
     "Notas/ARCHITECT.md.md",
     "Notas/SPEC.md.md",
     "Notas/Plantilla de AGENTS.md.md",

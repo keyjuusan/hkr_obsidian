@@ -16,4 +16,4 @@ No dejes que la sociedad te consuma; primero eres tú y después el mundo, atien
 
 Aprende a reconocer que a veces no puedes con todo; se que te gusta dar el máximo de ti, pero "no comas mas de lo que puedas masticar".
 
-Deberías de sentirte afortunada que te considere mi amiga. att, la parte de mi que te odia, que es consiente de todo lo que hice y seria capaz de hacer por ti.
+Deberías de sentirte afortunada que te considere mi amiga. att, la parte de mi que te odia, que es consiente de todo lo que hice y pude haber sido capaz de hacer por ti.
