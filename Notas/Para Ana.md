@@ -5,7 +5,7 @@ No me imagino lo complicado que debe ser cuidar de 3 niñas, pero...
 No les pegues a tus hijas. 
 En especial a Anto, aunque no lo creas ella esta muy herida por el daño emocional que le has probocado(no subestimes esto que te estoy diciendo) y es la razon del por que se sienten tan distanciadas y la desconfianza. Fuiste tu la que lo causo, no le exijas nada de eso a ella porque seria cruel de tu parte; haz un poco de conciencia por favor. Las heridas sanan con el tiempo solo si se les da el tratamiento adecuado, si no eres paciente no funcionara. Si no quieres sentirte sola mas adelante cuando crezca, te aconsejo que mejores tu relacion con ella, porque si no despues, en el mejor de los casos se termina alejando de ti y en el peor de los casos... se aleja de todos(si sabes a lo que me refiero) Dios no quiera.
 
-Con las niñas se que no llegaras a tales extremos, pero ten cuidado porque ellas te temen, porque han visto como tratas a Anto y eso no es repeto.
+Con las niñas se que no llegaras a tales extremos, pero ten cuidado porque ellas te temen, porque han visto como tratas a Anto y que te teman no es respeto.
 
 Tienes que ser mas creativa al castigar a las niñas cuando hagan algo mal, no les vayas a pegar simplemente porque no se te ocurrio nada. Si no se te ocurre nada solo hazles saber que estas enojada con ellas y ya.
 
@@ -25,4 +25,6 @@ Tia, yo siempre te he visto mas como una hermana mayor que como una tia. Me duel
 
 Por favor mas amor y respeto de parte tuya. Estoy seguro de que eso hubiera querido ella...
 
-Busca de Dios, no sientas que estas sola en esto; habla con el; ora. Pidele por esa paz que te gustaría que hubiera en la familia
+Busca de Dios, no sientas que estas sola en esto; habla con el; ora. Pidele por esa paz que te gustaría que hubiera en la familia.
+
+Yo estaré orando por ustedes
