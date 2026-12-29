@@ -5,6 +5,8 @@ Se que nuestra comunicación es EL "talón de Aquiles" de esta amistad, por eso 
 
 No se si ya te has dado cuenta, pero soy un sensible y en verdad te quiero(a pesar de todo); es increíble la cercanía que sentí contigo casi como lo sentiría con una prima que ha convivido un buen tiempo conmigo; te has convertido en un ser querido para mi, no podría evitar sentirme preocupado por ti.
 
+Disfrute verte y escucharte reir.
+
 Gracias por la compañía; Gracias por la atención; Gracias por el apoyo; Gracias por confiar en mi.
 
 Me vas a hacer falta, ojala no pase tanto tiempo para al menos pasar el rato en Stardew Valley.
@@ -16,4 +18,4 @@ No dejes que la sociedad te consuma; primero eres tú y después el mundo, atien
 
 Aprende a reconocer que a veces no puedes con todo; se que te gusta dar el máximo de ti, pero "no comas mas de lo que puedas masticar".
 
-Deberías de sentirte afortunada que te considere mi amiga. att, la parte de mi que te odia, que es consiente de todo lo que hice y pude haber sido capaz de hacer por ti.
+Deberías de sentirte afortunada que te considerara mi amiga. att, la parte de mi que te odia, que es consiente de todo lo que hice y pude haber sido capaz de hacer por ti.
